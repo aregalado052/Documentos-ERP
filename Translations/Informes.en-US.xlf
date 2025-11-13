@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file datatype="xml" source-language="es-ES" target-language="en-US" original="Informes">
+    <body>
+      <group id="body">
+
+        <trans-unit id="ReportExtension 433659270 - NamedType 248912261" size-unit="char" translate="yes" xml:space="preserve" al-object-target="ReportExtension 433659270">
+          <source>Banco</source>
+          <target>Bank</target>
+          <note from="Xliff Generator" annotates="general" priority="3">ReportExtension ProformaInvoiceExt - NamedType BankNameLbl</note>
+        </trans-unit>
+
+        <trans-unit id="ReportExtension 433659270 - NamedType 1560857719" size-unit="char" translate="yes" xml:space="preserve" al-object-target="ReportExtension 433659270">
+          <source>Nº de cuenta</source>
+          <target>Account No.</target>
+          <note from="Xliff Generator" annotates="general" priority="3">ReportExtension ProformaInvoiceExt - NamedType BankNoLbl</note>
+        </trans-unit>
+
+        <trans-unit id="ReportExtension 433659270 - NamedType 416272378" size-unit="char" translate="yes" xml:space="preserve" al-object-target="ReportExtension 433659270">
+          <source>IBAN</source>
+          <target>IBAN</target>
+          <note from="Xliff Generator" annotates="general" priority="3">ReportExtension ProformaInvoiceExt - NamedType IBANLbl</note>
+        </trans-unit>
+
+        <trans-unit id="ReportExtension 433659270 - NamedType 36769898" size-unit="char" translate="yes" xml:space="preserve" al-object-target="ReportExtension 433659270">
+          <source>Forma de pago</source>
+          <target>Payment Method</target>
+          <note from="Xliff Generator" annotates="general" priority="3">ReportExtension ProformaInvoiceExt - NamedType PaymentMethodDescLbl</note>
+        </trans-unit>
+
+        <trans-unit id="ReportExtension 433659270 - NamedType 2906320672" size-unit="char" translate="yes" xml:space="preserve" al-object-target="ReportExtension 433659270">
+          <source>Condiciones de pago</source>
+          <target>Payment Terms</target>
+          <note from="Xliff Generator" annotates="general" priority="3">ReportExtension ProformaInvoiceExt - NamedType PaymentTermsDescLbl</note>
+        </trans-unit>
+
+        <trans-unit id="ReportExtension 433659270 - NamedType 4020667215" size-unit="char" translate="yes" xml:space="preserve" al-object-target="ReportExtension 433659270">
+          <source>SWIFT / BIC</source>
+          <target>SWIFT / BIC</target>
+          <note from="Xliff Generator" annotates="general" priority="3">ReportExtension ProformaInvoiceExt - NamedType SWIFTLbl</note>
+        </trans-unit>
+
+      </group>
+    </body>
+  </file>
+</xliff>

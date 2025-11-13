@@ -1,8 +1,8 @@
 {
-  "id": "3f4c4b66-1f1a-4c5a-87b1-4d5a8aaa55e6",
-  "name": "Multiple Outputs in Prod. Orders",
+  "id": "3f4c4b66-1f1a-4c5a-87b1-5d5a8aaa55ea",
+  "name": "Informes",
   "publisher": "AREGALADO",
-  "version": "1.2.5.9",
+  "version": "1.0.1.2",
   "brief": "",
   "description": "",
   "privacyStatement": "",
@@ -11,7 +11,12 @@
   "url": "",
   "logo": "",
   
-  
+  "supportedLocales": [ "es-ES", "en-US" ],
+  "features": [
+  "NoImplicitWith",
+  "TranslationFile",
+  "GenerateCaptions"
+],
   
   "runtime": "14.0",
 
@@ -46,7 +51,7 @@
       "id": "f3552374-a1f2-4356-848e-196002525837"
     }
   ],
-  "features": [ "NoImplicitWith" ],
+ 
   
   "target": "Cloud"
 }
